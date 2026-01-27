@@ -8,3 +8,10 @@
     margin: 0;
     box-sizing: inherit;
 }
+
+.site-header {
+    padding: 20px;
+    background-color: #222;
+    color: white;
+    font-family: 'Sixtyfour Convergence', sans-serif;
+}
