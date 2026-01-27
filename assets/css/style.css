@@ -16,6 +16,22 @@
     font-family: 'Sixtyfour Convergence', sans-serif;
 }
 
+.site-header h1 {
+    margin-bottom: 10px;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-list a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
 .main-content {
     padding: 40px;
 }
@@ -24,4 +40,12 @@
     color: red;
     font-family: 'Sixtyfour Convergence', sans-serif;
     font-size: 20px;
+}
+
+.site-footer {
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    font-family: 'Sixtyfour Convergence', sans-serif;
 }
