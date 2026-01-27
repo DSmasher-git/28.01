@@ -8,3 +8,44 @@
     margin: 0;
     box-sizing: inherit;
 }
+
+.site-header {
+    padding: 20px;
+    background-color: #222;
+    color: white;
+    font-family: 'Sixtyfour Convergence', sans-serif;
+}
+
+.site-header h1 {
+    margin-bottom: 10px;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-list a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-content {
+    padding: 40px;
+}
+
+.main-text {
+    color: red;
+    font-family: 'Sixtyfour Convergence', sans-serif;
+    font-size: 20px;
+}
+
+.site-footer {
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    font-family: 'Sixtyfour Convergence', sans-serif;
+}
