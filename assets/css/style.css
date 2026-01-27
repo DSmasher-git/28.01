@@ -15,3 +15,13 @@
     color: white;
     font-family: 'Sixtyfour Convergence', sans-serif;
 }
+
+.main-content {
+    padding: 40px;
+}
+
+.main-text {
+    color: red;
+    font-family: 'Sixtyfour Convergence', sans-serif;
+    font-size: 20px;
+}
